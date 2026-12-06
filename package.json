@@ -1,0 +1,17 @@
+{
+  "name": "ring-untangle-tool",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "解环大师（一环套一环）· 核玩工具（单文件离线版）",
+  "scripts": {
+    "build": "node build.mjs",
+    "test:logic": "node test/logic-test.mjs",
+    "test": "node test/run-test.mjs",
+    "test:all": "node test/logic-test.mjs && node test/run-test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright-core": "^1.48.0"
+  }
+}
